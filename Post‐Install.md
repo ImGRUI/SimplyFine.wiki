@@ -21,6 +21,3 @@ Using ZGC Generational GC is my highly recommendation, but it requires Java 21 (
 </details>
 
 The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.
-
-[<img alt="discord-plural" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-plural_vector.svg">](https://discord.gg/GnQzyVKjZW)
-[<img alt="modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg">](https://modrinth.com/modpack/sif)

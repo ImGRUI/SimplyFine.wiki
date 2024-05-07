@@ -1,6 +1,6 @@
 # Further Optimization
 
-**This is an addition to the SO wiki, so be sure to read it first.**
+**This is an addition to the SO wiki, so make sure to read it first.**
 
 ## Removing unused mods
 

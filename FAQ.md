@@ -7,7 +7,7 @@ The goal of this modpack is to be as minimalistic as possible and support all Op
 
 Very unlikely.
 
-if I create Quilt versions of this modpack, the load of updates would almost double. As of 26.04.24, I would have to maintain 13 versions. There are very small differences between Quilt and Fabric (LambdaBetterGrass and OkZoomer) and I don't see the point in maintaining them, so you can create this version for yourself.
+If I create Quilt versions of this modpack, the load of updates would almost double. As of 26.04.24, I would have to maintain 13 versions. There are very small differences between Quilt and Fabric (LambdaBetterGrass and OkZoomer) and I don't see the point in maintaining them, so you can create this version for yourself. Additionally, Quilt updates slower.
 
 ### Can I use SIF/parts of it as a base for my modpack?
 
@@ -15,4 +15,4 @@ Yes, as long as you provide credit where it's visible. A note at the end of your
 
 ### I've encountered a bug, what do I do?
 
-Test it on pure SO. if the bug appears on SO - Report it to them ([SO Github](https://github.com/HyperSoop/Simply-Optimized/issues) or [Discord Server](https://discord.gg/WSQdQZUjeR)). If this is a SIF bug, report it to [Issues.](https://github.com/ImGRUI/SimplyFine/issues)
+Test it on pure SO. if the bug appears on SO - Report it to them ([SO Github](https://github.com/HyperSoop/Simply-Optimized/issues) or [Discord Server](https://discord.gg/WSQdQZUjeR)). If this is a SIF bug, report it to [Discord](https://discord.gg/GnQzyVKjZW) or [Issues.](https://github.com/ImGRUI/SimplyFine/issues)

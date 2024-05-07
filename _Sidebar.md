@@ -1,0 +1,2 @@
+ - [FAQ](https://github.com/ImGRUI/SimplyFine/wiki/FAQ)
+ - [Post-Install](https://github.com/ImGRUI/SimplyFine/wiki/Post%E2%80%90Install)

@@ -7,7 +7,9 @@ The goal of this modpack is to be as minimalistic as possible and support all Op
 
 Very unlikely.
 
-If I create Quilt versions of this modpack, the load of updates would almost double. As of 26.04.24, I would have to maintain 13 versions. There are very small differences between Quilt and Fabric (LambdaBetterGrass and OkZoomer) and I don't see the point in maintaining them, so you can create this version for yourself. Additionally, Quilt updates slower.
+If I create Quilt versions of this modpack, the load of updates would almost double. As of 26.04.24, I would have to maintain 13 versions. There are very small differences between Quilt and Fabric (LambdaBetterGrass and OkZoomer) and I don't see the point in maintaining them, so you can create this version for yourself.
+
+Additionally, Quilt updates slower.
 
 ### Can I use SIF/parts of it as a base for my modpack?
 

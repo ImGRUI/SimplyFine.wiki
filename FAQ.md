@@ -16,6 +16,3 @@ Yes, as long as you provide credit where it's visible. A note at the end of your
 ### I've encountered a bug, what do I do?
 
 Test it on pure SO. if the bug appears on SO - Report it to them ([SO Github](https://github.com/HyperSoop/Simply-Optimized/issues) or [Discord Server](https://discord.gg/WSQdQZUjeR)). If this is a SIF bug, report it to [Discord](https://discord.gg/GnQzyVKjZW) or [Issues.](https://github.com/ImGRUI/SimplyFine/issues)
-
-[<img alt="discord-plural" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-plural_vector.svg">](https://discord.gg/GnQzyVKjZW)
-[<img alt="modrinth" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg">](https://modrinth.com/modpack/sif)

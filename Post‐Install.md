@@ -23,7 +23,7 @@ Using ZGC Generational is my highly recommendation, but it requires Java 21 (MC 
 
 ***
 
-If your FPS drops significantly when using ZGC Generational, or you're low on memory, you can use old G1GC. **Note that in 1.20.5 and higher, using ZGC Generational works much better** (from my tests G1GC causing stutters very frequently).
+If your FPS drops significantly when using ZGC Generational, or you're low on memory, you can use old G1GC. **Note that in 1.20.5 and higher, using ZGC Generational works much better** (from my tests G1GC causing freezes very frequently).
 
 <details>
     <summary>G1GC with Minecraft performant flags (without memory allocation and Large Pages):</summary>
@@ -35,5 +35,5 @@ If your FPS drops significantly when using ZGC Generational, or you're low on me
 
 ***
 
-Using Large Pages is quite unstable for me, causes YACL crashes and increases load times, and I can't recommend using it. You can test its behavior on your own machine by reading this paragraph: [Large Pages.](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks?tab=readme-ov-file#large-pages)  
+Using Large Pages is quite unstable for me, causing YACL crashes and increasing load times, and I can't recommend using it. You can test its behavior on your own machine by reading this paragraph: [Large Pages.](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks?tab=readme-ov-file#large-pages)  
 Remember that using Large Pages requires admin privileges on Windows. This is a security risk, and you should skip it if you aren't comfortable with that.

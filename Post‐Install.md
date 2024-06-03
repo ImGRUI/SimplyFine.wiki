@@ -10,7 +10,11 @@ If you have used OptiFine but not all of its features, you should disable/uninst
 
 JVM Optimization is a great way to improve performance and remove lag spikes; Good flags lie at https://github.com/brucethemoose/Minecraft-Java-Performance-Flags. The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.
 
-Using ZGC Generational is my highly recommendation, but it requires Java 21 (MC >=1.20.5) and more memory (6-8GB allocated is fine). You can use Java 21 on older versions too, such as 1.20, 1.18, 1.16 and etc.  
+<hr>
+
+### Choosing GC with optimized flags
+
+ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more memory (6-8GB allocated is fine) and probably more `ConcGCThreads`. You can use Java 21 on older versions too, such as 1.20, 1.18 and 1.16.  
 **Please note that GraalVM doesn't currently support ZGC Generational ([#8117](https://github.com/oracle/graal/issues/8117)).**
 
 <details>
@@ -25,7 +29,7 @@ Using ZGC Generational is my highly recommendation, but it requires Java 21 (MC 
 
 If your FPS drops significantly when using ZGC Generational, or you're low on memory, you can use Shenandoah.
 
-Shenandoah is a low pause time garbage collector, which performs well on clients. It's available from JDK 11, for Java 8 you'll need to use Red Hat OpenJDK.  
+Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from JDK 11, for Java 8 you'll need to use Red Hat OpenJDK.  
 **Note that any Oracle JDK builds doesn't provide Shenandoah.**
 
 <details>

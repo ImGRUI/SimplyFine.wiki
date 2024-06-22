@@ -8,13 +8,13 @@ If you have used OptiFine but not all of its features, you should disable/uninst
 
 ## JVM Optimization
 
-JVM Optimization is a great way to improve performance and remove lag spikes; Good flags lie at https://github.com/brucethemoose/Minecraft-Java-Performance-Flags. The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.
+JVM Optimization is a great way to improve performance and remove lag spikes; Good flags lie at https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks. The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.
 
 <hr>
 
 ### Choosing GC with optimized flags
 
-ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more memory (6-8GB allocated is fine) and probably more `ConcGCThreads`. You can use Java 21 on older versions too, such as 1.20, 1.18 and 1.16.  
+ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more memory (6-8GB allocated is fine) and probably more `ConcGCThreads`.  
 **Please note that GraalVM doesn't currently support ZGC Generational ([#8117](https://github.com/oracle/graal/issues/8117)).**
 
 <details>

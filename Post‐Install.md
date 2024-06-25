@@ -15,7 +15,7 @@ JVM Optimization is a great way to improve performance and remove lag spikes; Go
 ### Choosing GC with optimized flags
 
 ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more memory (6-8GB allocated is fine) and probably more `ConcGCThreads`.  
-**Please note that GraalVM doesn't currently support ZGC Generational ([#8117](https://github.com/oracle/graal/issues/8117)).**
+**Please note that GraalVM doesn't currently support ZGC Generational [#8117](https://github.com/oracle/graal/issues/8117) (Planed for JDK 23).**
 
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>

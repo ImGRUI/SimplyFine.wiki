@@ -11,6 +11,14 @@ If I create Quilt versions of this modpack, the load of updates would almost dou
 
 Additionally, Quilt updates slower.
 
+### Why are Sign Text Buffering and Universal HUD Batching disabled in ImmediatelyFast?
+
+These experimental optimizations break some things, such as Unicode characters or crosshair with some mods. You can re-enable them with this additions to ImmediatelyFast config:
+
+Sign Buffering: `"experimental_sign_text_buffering": true`
+
+Universal HUD Batching (1.20.6+): `"experimental_universal_hud_batching": true`
+
 ### Can I use SIF/parts of it as a base for my modpack?
 
 Yes, as long as you provide credit where it's visible. A note at the end of your modpack's page, linking back to SIF, is enough.

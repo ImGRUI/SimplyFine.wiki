@@ -42,5 +42,5 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 
 ***
 
-Using Large Pages is quite unstable for me, causing YACL crashes and increasing load times, and I can't recommend using it. You can test its behavior on your own machine by reading this paragraph: [Large Pages.](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks?tab=readme-ov-file#large-pages)  
+Using Large Pages is quite unstable for me, causing YACL crashes and increasing load times, and I can't recommend using it. You can test its behavior on your own machine by reading this paragraph: [Large Pages.](https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks?tab=readme-ov-file#large-pages)  
 **Remember that using Large Pages requires admin privileges on Windows. This is a security risk, and you should skip it if you aren't comfortable with that.**

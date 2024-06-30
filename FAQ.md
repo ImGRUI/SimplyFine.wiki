@@ -13,7 +13,7 @@ Additionally, Quilt updates slower.
 
 ### Why are Sign Text Buffering and Universal HUD Batching disabled in ImmediatelyFast?
 
-These experimental optimizations break some things, such as Unicode characters or crosshair with some mods. You can re-enable them with this additions to ImmediatelyFast config:
+These experimental optimizations break some things, such as Unicode characters or crosshair with some frequently used mods. You can re-enable them with this additions to ImmediatelyFast config:
 
 Sign Buffering: `"experimental_sign_text_buffering": true`
 

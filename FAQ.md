@@ -17,7 +17,7 @@ These experimental optimizations break some things, such as Unicode characters o
 
 Sign Buffering: `"experimental_sign_text_buffering": true`
 
-Universal HUD Batching (1.20.6+): `"experimental_universal_hud_batching": true`
+Universal HUD Batching (1.20.5+): `"experimental_universal_hud_batching": true`
 
 ### Can I use SIF/parts of it as a base for my modpack?
 

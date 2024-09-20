@@ -11,11 +11,18 @@ If I create Quilt versions of this modpack, the load of updates would almost dou
 
 Additionally, Quilt updates slower.
 
-### Why are Sign Text Buffering disabled in ImmediatelyFast?
+### What are some of the config changes?
 
-That experimental optimization breaks Unicode characters. You can re-enable it with this addition to ImmediatelyFast config:
+Currently, there's 3 mods from SO that received config changes - **ImmediatelyFast, More Culling and No Chat Reports.**
+
+**ImmediatelyFast** - Sign Text Buffering is disabled. That experimental optimization breaks Unicode characters. You can re-enable it with this addition to ImmediatelyFast config:
 
  `"experimental_sign_text_buffering": true`
+
+**More Culling** - Starting with 1.19.4, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
+Starting with 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much in 1.20.1 and higher, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.
+
+**No Chat Reports** - Server Safety and Encryption buttons are disabled.
 
 ### Can I use SIF/parts of it as a base for my modpack?
 

@@ -20,7 +20,7 @@ Currently, there's 3 mods from SO that received config changes - **ImmediatelyFa
  `"experimental_sign_text_buffering": true`
 
 **More Culling** - Starting with 1.19.4, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
-Starting with 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much in 1.20.1 and higher, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.
+Starting with 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much in 1.20.1 and higher, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.  
 Leaves culling is set to Depth 3 instead of Depth 2 to look better.
 
 **No Chat Reports** - Server Safety and Encryption buttons are disabled.

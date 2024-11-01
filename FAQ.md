@@ -13,7 +13,9 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 3 mods from SO that received config changes - **ImmediatelyFast, More Culling and No Chat Reports.**
+Currently, there's 4 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, More Culling and No Chat Reports.**
+
+**BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
 
 **ImmediatelyFast** - Sign Text Buffering is disabled. That experimental optimization breaks Unicode characters. You can re-enable it with this addition to ImmediatelyFast config:
 

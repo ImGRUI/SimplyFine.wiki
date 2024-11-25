@@ -8,8 +8,8 @@ If you have used OptiFine but not all of its features, you should disable/uninst
 
 ## JVM Optimization
 
-JVM Optimization is a great way to improve performance and remove lag spikes; ~~Good flags lie at https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks. The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.~~  
-25.11.24 - I can't recommend using this set of flags, as they're out of date and most of them don't affect performance. Instead, tested and useful arguments for 2 different GC will be presented below, and you can choose any of them.
+JVM Optimization is a great way to improve performance and remove lag spikes; ~~Good flags lie at https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks.~~ The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.  
+25.11.24 - I can't recommend using this set of flags, as they're out of date and many of them don't affect performance. Instead, tested and useful arguments for 2 different GC will be presented below, and you can choose any of them.
 
 <hr>
 
@@ -38,7 +38,7 @@ Please note, that in JDK 23 `-XX:+ZGenerational` option is set by default when u
 
 ***
 
-If your FPS drops significantly when using ZGC Generational, or you're low on memory, you can use Shenandoah.
+If you're low on memory, you can use Shenandoah.
 
 Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from JDK 11, for Java 8 you'll need to use Red Hat OpenJDK.  
 **Note that any Oracle JDK builds doesn't provide Shenandoah.**

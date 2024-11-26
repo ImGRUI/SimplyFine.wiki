@@ -35,7 +35,7 @@ There's plenty of Java runtimes, but for Minecraft clients I recommend choosing 
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
  - GraalVM - Unlike the two above, uses a more aggressive Java compiler and has several optimizations that can also be enabled via flags. [Downloads](https://www.graalvm.org/downloads/)
 
-If you don't know what to pick, I personally use Azul Zulu.
+If you don't know what to pick, I personally use and can recommend Azul Zulu JRE.
 
 ***
 
@@ -51,10 +51,10 @@ ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >
 
 </details>
 
-Please note, that in Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument should be removed in this and future versions.
+**Note that in Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument should be removed in this and future versions.**
 
 <details>
-    <summary>Flags without `-XX:+ZGenerational` (for Java 23 and later):</summary>
+    <summary>Flags without -XX:+ZGenerational (for Java 23 and later):</summary>
 
     -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:AllocatePrefetchStyle=1 -XX:+ZProactive -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps
 
@@ -64,7 +64,7 @@ Please note, that in Java 23 `-XX:+ZGenerational` option is set by default when 
 
 If you're low on memory, you can use Shenandoah.
 
-Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from Java 11, for Java 8 you'll need to use [Red Hat OpenJDK](https://developers.redhat.com/products/openjdk/download).  
+Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from Java 11, for Java 8 you'll need to use [Red Hat OpenJDK.](https://developers.redhat.com/products/openjdk/download)  
 **Note that any Oracle Java builds doesn't provide Shenandoah.**
 
 <details>

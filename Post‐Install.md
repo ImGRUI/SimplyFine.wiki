@@ -41,7 +41,7 @@ If you don't know what to pick, I personally use and can recommend Azul Zulu JRE
 
 ### Choosing GC with optimized flags
 
-ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5) and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.
+ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.
 **Please note that GraalVM doesn't currently support ZGC Generational [#8117](https://github.com/oracle/graal/issues/8117) (Planed for JDK 24).** 
 
 <details>
@@ -62,7 +62,7 @@ ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >
 
 ***
 
-If you're low on memory, you can use Shenandoah.
+If you're low on memory, or you're more CPU limited, you can use Shenandoah.
 
 Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from Java 11, for Java 8 you'll need to use [Red Hat OpenJDK.](https://developers.redhat.com/products/openjdk/download)  
 **Note that any Oracle Java builds doesn't provide Shenandoah.**
@@ -70,7 +70,7 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 <details>
     <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:AllocatePrefetchStyle=1 -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000
+    -XX:+UnlockExperimentalVMOptions -XX:AllocatePrefetchStyle=1 -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
 
 </details>
 

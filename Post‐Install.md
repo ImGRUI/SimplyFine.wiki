@@ -33,7 +33,8 @@ There's plenty of Java runtimes, but for Minecraft clients I recommend choosing 
 
  - Adoptium - [Downloads](https://adoptium.net/temurin/releases/?package=jre)
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
- - GraalVM - Unlike the two above, uses a more aggressive Java compiler and has several optimizations that can also be enabled via flags. [Downloads](https://www.graalvm.org/downloads/)
+ - GraalVM - Unlike the two above, uses a more aggressive Java compiler and has several optimizations that can also be enabled via flags. [Downloads](https://www.graalvm.org/downloads/)  
+GraalVM also has early access builds, which can be downloaded on this page - [Downloads](https://github.com/graalvm/oracle-graalvm-ea-builds/releases)
 
 If you don't know what to pick, I personally use and can recommend Azul Zulu JRE.
 
@@ -42,7 +43,7 @@ If you don't know what to pick, I personally use and can recommend Azul Zulu JRE
 ### Choosing GC with optimized flags
 
 ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.
-**Please note that GraalVM doesn't currently support ZGC Generational [#8117](https://github.com/oracle/graal/issues/8117) (Planed for JDK 24).** 
+**If you want to use GraalVM, support for ZGC Generational has only been added in JDK 24, which you can download here - [Downloads](https://github.com/graalvm/oracle-graalvm-ea-builds/releases)** 
 
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>

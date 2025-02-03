@@ -25,7 +25,7 @@ Currently, there's 5 mods from SO that received config changes - **BadOptimizati
 
 **More Culling** - In 1.19.4 and up, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
 In 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.  
-In 1.20.1 and up, BlockState Culling is disabled due to various issues (incorrect culling, 3D trapdoors problems and such). Old configs for related options are not deleted, so you can enable it back if you want.
+In 1.20.1 and up, BlockState Culling is disabled due to various issues (incorrect culling, 3D trapdoors problems and such). Old configs for related options are not deleted, so you can enable it back if you want.  
 Leaves culling is set to Depth 3 instead of Depth 2 to look better (will affect if you turn on BlockState Culling).
 
 **No Chat Reports** - Server Safety and Encryption buttons are disabled.

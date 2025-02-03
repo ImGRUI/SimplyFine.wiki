@@ -21,7 +21,7 @@ Currently, there's 5 mods from SO that received config changes - **BadOptimizati
 
  `"experimental_sign_text_buffering": true`
 
-**ModernFix** - deduplicate_location is disabled due to lags with dynamic lighting when using BetterGrassify x LambDynamicLights; dynamic_resources is disabled from 1.21.1 and up, as it causing issues with Enhanced Block Enities
+**ModernFix** - deduplicate_location is disabled due to lags with dynamic lighting when using BetterGrassify x LambDynamicLights; dynamic_resources is disabled from 1.21.1 and up, as it causing issues with Enhanced Block Enities.
 
 **More Culling** - In 1.19.4 and up, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
 In 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.  

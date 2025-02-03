@@ -13,7 +13,7 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 4 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, More Culling and No Chat Reports.**
+Currently, there's 5 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, ModernFix, More Culling and No Chat Reports.**
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
 
@@ -21,9 +21,12 @@ Currently, there's 4 mods from SO that received config changes - **BadOptimizati
 
  `"experimental_sign_text_buffering": true`
 
-**More Culling** - Starting with 1.19.4, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
+**ModernFix** - deduplicate_location is disabled due to lags with dynamic lighting when using BetterGrassify x LambDynamicLights; dynamic_resources is disabled from 1.21.1 and up, as it causing issues with Enhanced Block Enities
+
+**More Culling** - In 1.19.4 and up, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  
 In 1.20.1, Custom Item Frame Renderer and Powder Snow Culling are disabled. Custom Item Frame Renderer doesn't improve performance much, often causing regressions. Powder Snow Culling breaks powder snow ability to let light through.  
-Leaves culling is set to Depth 3 instead of Depth 2 to look better.
+In 1.20.1 and up, BlockState Culling is disabled due to various issues (incorrect culling, 3D trapdoors problems and such). Old configs for related options are not deleted, so you can enable it back if you want.
+Leaves culling is set to Depth 3 instead of Depth 2 to look better (will affect if you turn on BlockState Culling).
 
 **No Chat Reports** - Server Safety and Encryption buttons are disabled.
 

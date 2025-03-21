@@ -43,7 +43,6 @@ If you don't know what to pick, I personally use and can recommend Azul Zulu JRE
 ### Choosing GC with optimized flags
 
 ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.
-**If you want to use GraalVM, support for ZGC Generational has only been added in JDK 24, which you can download here - [Downloads](https://github.com/graalvm/oracle-graalvm-ea-builds/releases)** 
 
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>

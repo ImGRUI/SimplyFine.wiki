@@ -21,6 +21,8 @@ Currently, there's 5 mods from SO that received config changes - **BadOptimizati
 
  `"experimental_sign_text_buffering": true`
 
+`experimental_universal_hud_batching` is also disabled for better mod compatibility.
+
 **ModernFix** - deduplicate_location is disabled due to lags with dynamic lighting when using BetterGrassify x LambDynamicLights; dynamic_resources is disabled from 1.21.1 and up, as it causing issues with Enhanced Block Enities.
 
 **More Culling** - In 1.19.4 and up, Entity Model Culling is disabled (should disable itself when sodium is installed, but it doesn't, causing issues with entities).  

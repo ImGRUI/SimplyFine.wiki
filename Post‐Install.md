@@ -8,7 +8,7 @@ If you have used OptiFine but not all of its features, you should disable/uninst
 
 ## Nvidium
 
-Nvidium is a replacement engine for Sodium, that hasn't been updated for a long time. There's updated fork that I'm not including yet due to potential crashes and other issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
+Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to potential crashes and other issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
 
 ## JVM Optimization
 

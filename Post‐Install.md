@@ -6,6 +6,10 @@
 
 If you have used OptiFine but not all of its features, you should disable/uninstall the mods you don't use for its features. They can decrease performance for nothing, especially LambDynamicLights.
 
+## Nvidium
+
+Nvidium is a replacement engine for Sodium, that hasn't been updated for a long time. There's updated fork that I'm not including yet due to potential crashes and other issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
+
 ## JVM Optimization
 
 JVM Optimization is a great way to improve performance and remove lag spikes; ~~Good flags lie at https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks.~~ The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.  

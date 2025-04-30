@@ -4,7 +4,7 @@
 
 ## Removing unused mods
 
-If you have used OptiFine but not all of its features, you should disable/uninstall the mods you don't use for its features. They can decrease performance for nothing, especially LambDynamicLights.
+If you have used OptiFine but not all of its features, you may disable/uninstall the mods you don't use for its features, to benefit from faster loading times and possibly higher performance.
 
 ## Nvidium
 
@@ -46,23 +46,18 @@ If you don't know what to pick, I personally use and can recommend Azul Zulu JRE
 
 ### Choosing GC with optimized flags
 
-ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.
+ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.  
+In Java 24 and later, you can also add `-XX:+UseCompactObjectHeaders` to this flags.
 
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:AllocatePrefetchStyle=1 -XX:+ZProactive -XX:+ZGenerational -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps
+    -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZProactive -XX:+ZGenerational -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+TrustFinalNonStaticFields
 
 </details>
 
-**Note that in Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument should be removed in this and future versions.**
-
-<details>
-    <summary>Flags without -XX:+ZGenerational (for Java 23 and later):</summary>
-
-    -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:AllocatePrefetchStyle=1 -XX:+ZProactive -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps
-
-</details>
+> [!NOTE]
+> In Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument should be removed in this and future versions.
 
 ***
 
@@ -74,9 +69,12 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 <details>
     <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:AllocatePrefetchStyle=1 -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
+    -XX:+UnlockExperimentalVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:+PerfDisableSharedMem -XX:+TrustFinalNonStaticFields -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
 
 </details>
+
+> [!NOTE]
+> You may need to remove `-XX:ShenandoahGCMode=iu` in newer Java versions.
 
 ***
 

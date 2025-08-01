@@ -13,7 +13,7 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 5 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling and No Chat Reports.**
+Currently, there's 6 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling and No Chat Reports.**
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
 

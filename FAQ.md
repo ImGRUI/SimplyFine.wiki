@@ -13,7 +13,7 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 5 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, ModernFix, More Culling and No Chat Reports.**
+Currently, there's 5 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling and No Chat Reports.**
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
 
@@ -22,6 +22,8 @@ Currently, there's 5 mods from SO that received config changes - **BadOptimizati
  `"experimental_sign_text_buffering": true`
 
 `experimental_universal_hud_batching` is also disabled for better mod compatibility.
+
+**Lithium** - experimental optimizations are disabled for safety.
 
 **ModernFix** - deduplicate_location is disabled due to lags with dynamic lighting when using BetterGrassify x LambDynamicLights; dynamic_resources is disabled from 1.21.1 and up, as it causing issues with Enhanced Block Enities.
 

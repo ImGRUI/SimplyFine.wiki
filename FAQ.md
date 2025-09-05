@@ -13,7 +13,7 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 6 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling and No Chat Reports.**
+Currently, there's 7 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports and ThreadTweak.**
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
 
@@ -33,6 +33,8 @@ In 1.20.1 and up, BlockState Culling is disabled due to various issues (incorrec
 Leaves culling is set to Depth 3 instead of Depth 2 to look better (will affect if you turn on BlockState Culling).
 
 **No Chat Reports** - Server Safety and Encryption buttons are disabled.
+
+**ThreadTweak** - Removed custom priorities.
 
 ### Can I use SIF/parts of it as a base for my modpack?
 

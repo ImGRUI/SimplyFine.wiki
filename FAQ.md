@@ -13,9 +13,11 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 7 mods from SO that received config changes - **BadOptimizations, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports and ThreadTweak.**
+Currently, there's 9 mods from SO that received config changes - **BadOptimizations, EntityCulling, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports, Sodium and ThreadTweak.** Its mainly done for better compatibility and experience.
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
+
+**EntityCulling** - sleepDelay is set to 50 to not look too slow.
 
 **ImmediatelyFast** - Sign Text Buffering is disabled. That experimental optimization breaks Unicode characters. You can re-enable it with this addition to ImmediatelyFast config:
 
@@ -33,6 +35,8 @@ In 1.20.1 and up, BlockState Culling is disabled due to various issues (incorrec
 Leaves culling is set to Depth 3 instead of Depth 2 to look better (will affect if you turn on BlockState Culling).
 
 **No Chat Reports** - Server Safety and Encryption buttons are disabled.
+
+**Sodium** - Removed CPU render ahead limit override.
 
 **ThreadTweak** - Removed custom priorities.
 

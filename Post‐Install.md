@@ -2,6 +2,10 @@
 
 **This is an addition to the SO wiki, so make sure to read it first.**
 
+## Nvidium (Nvidia-only, 16xx+)
+
+Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
+
 ## Removing unused mods
 
 If you have used OptiFine but not all of its features, you may disable/uninstall the mods you don't use for its features, to benefit from faster loading times and possibly higher performance.

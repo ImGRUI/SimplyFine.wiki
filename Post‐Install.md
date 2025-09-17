@@ -52,7 +52,7 @@ In Java 24 and later, you can also add `-XX:+UseCompactObjectHeaders` to this fl
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+TrustFinalNonStaticFields
+    -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+TrustFinalNonStaticFields -XX:-DontCompileHugeMethods
 
 </details>
 
@@ -69,7 +69,7 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 <details>
     <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+TrustFinalNonStaticFields -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
+    -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+TrustFinalNonStaticFields -XX:-DontCompileHugeMethods -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
 
 </details>
 

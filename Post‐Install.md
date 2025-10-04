@@ -2,13 +2,17 @@
 
 **This is an addition to the SO wiki, so make sure to read it first.**
 
-## Nvidium (Nvidia-only, 16xx+)
-
-Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
-
 ## Removing unused mods
 
 If you have used OptiFine but not all of its features, you may disable/uninstall the mods you don't use for its features, to benefit from faster loading times and possibly higher performance.
+
+## Enabling More Culling BlockState Culling
+
+Due to some issues, BlockState Culling is not enabled by default. SIF ships all necessary tweaks to More Culling, so all features will be there when  enabling BlockState Culling back again. This can greatly help FPS stability in bamboo jungle or such heavy scenarios.
+
+## Nvidium (Nvidia-only, 16xx+)
+
+Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
 
 ## JVM Optimization
 
@@ -69,7 +73,7 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 <details>
     <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+UseShenandoahGC -XX:ShenandoahGCMode=iu -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive
+    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
 
 </details>
 

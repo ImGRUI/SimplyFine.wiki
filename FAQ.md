@@ -11,6 +11,12 @@ If I create Quilt versions of this modpack, the load of updates would almost dou
 
 Additionally, Quilt updates slower.
 
+### What mods from SO have been removed and why?
+
+**Noisium** - basically placebo even in 1.20.1.
+
+**Very Many Players** - has a very few optimizations for client, some of them break mods, and it's not very sustainable for client use.
+
 ### What are some of the config changes?
 
 Currently, there's 9 mods from SO that received config changes - **BadOptimizations, EntityCulling, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports, Sodium and ThreadTweak.** Its mainly done for better compatibility and experience.

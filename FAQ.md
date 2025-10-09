@@ -19,9 +19,11 @@ Additionally, Quilt updates slower.
 
 ### What are some of the config changes?
 
-Currently, there's 9 mods from SO that received config changes - **BadOptimizations, EntityCulling, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports, Sodium and ThreadTweak.** Its mainly done for better compatibility and experience.
+Currently, there's 10 mods from SO that received config changes - **BadOptimizations, C2ME, EntityCulling, ImmediatelyFast, Lithium, ModernFix, More Culling, No Chat Reports, Sodium and ThreadTweak.** Its mainly done for better compatibility and experience.
 
 **BadOptimizations** - Lightmap updates is set to 20 to not look jittery.
+
+**C2ME** - `compatibilityMode` is set to true (default). `syncPlayerTickets` is also set to true (default).
 
 **EntityCulling** - sleepDelay is set to 50 to not look too slow.
 

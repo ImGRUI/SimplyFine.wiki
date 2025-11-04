@@ -82,4 +82,4 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 
 ***
 
-Using Large Pages is quite unstable for me, causing YACL crashes and increasing load times, and I can't recommend using it. You can test its behavior on your own machine by reading this paragraph: [Large Pages.](https://github.com/Mukul1127/Minecraft-Java-Flags/blob/main/README.md#large-pages)
+Using Large Pages is another way to boost performance, but tinker with it on your own risk: [Large Pages.](https://github.com/Mukul1127/Minecraft-Java-Flags/blob/main/README.md#large-pages)

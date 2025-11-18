@@ -46,7 +46,7 @@ Leaves culling is set to Check Surrounding to look better (will affect if you tu
 
 **Sodium** - Removed CPU render ahead limit override.
 
-**ThreadTweak** - New custom priorities: 4 3 1 3 4
+**ThreadTweak** - New custom priorities: 4 3 3 3 4
 
 ### Can I use SIF/parts of it as a base for my modpack?
 

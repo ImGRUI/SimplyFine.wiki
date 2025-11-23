@@ -50,35 +50,50 @@ If you don't know what to pick, I personally use and can recommend Azul Zulu JRE
 
 ### Choosing GC with optimized flags
 
-ZGC Generational it's a no pause garbage collector, which requires Java 21 (MC >=1.20.5), more CPU power and more memory (though not that much). If you can use it, do that, as it provides 0 lags when freeing memory.  
-In Java 24 and later, you can also add `-XX:+UseCompactObjectHeaders` to this flags.
+> [!NOTE]
+> In Java 24 and later, you can also add `-XX:+UseCompactObjectHeaders` to any of these JVM flags.
+
+ZGC Generational it's a no pause garbage collector, which requires Java 21, more CPU power and more memory. It provides 0 lags when freeing memory.
 
 <details>
     <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+UseZGC -XX:+ZGenerational
+    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseZGC -XX:+ZGenerational
 
 </details>
 
 > [!NOTE]
-> In Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument should be removed in this and future versions.
+> In Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument may be removed in this and future versions.
 
 ***
 
 If you're low on memory, or you're more CPU limited, you can use Shenandoah.
 
 Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from Java 11, for Java 8 you'll need to use [Red Hat OpenJDK.](https://developers.redhat.com/products/openjdk/download)  
-**Note that any Oracle Java builds doesn't provide Shenandoah.**
+**Note that any Oracle Java builds don't provide Shenandoah.**
 
 <details>
     <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
+    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
 
 </details>
 
 > [!NOTE]
 > You may need to remove `-XX:ShenandoahGCMode=iu` in newer Java versions.
+
+***
+
+If Shenandoah and ZGC Generational are not suitable for your system, you could stick with G1GC defaults.
+
+Some launchers may not set any JVM arguments, which can lead to random freezes. In this case, try to manually set them.
+
+<details>
+    <summary>G1GC with Minecraft performant flags (without memory allocation and Large Pages):</summary>
+
+    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
+</details>
 
 ***
 

@@ -33,7 +33,7 @@ JVM Optimization is a great way to improve performance and remove lag spikes; ~~
 
 </details>
 
-I recommend sticking with Java 22+, since C2ME has native optimization active only when using newer Java.
+I recommend sticking with latest Java, since C2ME has native optimization active only when using newer Java (22+).
 
 ### Choosing Java runtime
 

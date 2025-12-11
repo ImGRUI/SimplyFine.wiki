@@ -10,6 +10,10 @@ If you have used OptiFine but not all of its features, you may disable/uninstall
 
 Due to some issues, BlockState Culling is not enabled by default. SIF ships all necessary tweaks to More Culling, so all features will be there when  enabling BlockState Culling back again. This can greatly help FPS stability in bamboo jungle or such heavy scenarios.
 
+## Enabling ModernFix dynamic_resources
+
+This optimization is huge for memory usage, but conflicts with mods like Better Block Entities or Enhanced Block Entities. Enable it if you don't use this mods or it doesn't break anything.
+
 ## Nvidium (Nvidia-only, 16xx+)
 
 Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).

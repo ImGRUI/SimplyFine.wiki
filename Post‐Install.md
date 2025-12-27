@@ -20,11 +20,6 @@ Nvidium is a replacement engine for Sodium that hasn't been updated for a long t
 
 ## JVM Optimization
 
-JVM Optimization is a great way to improve performance and remove lag spikes; ~~Good flags lie at https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks.~~ The article also has a section about GraalVM, which is a Java distribution with more than a few optimizations which may be helpful as well.  
-25.11.24 - I can't recommend using this set of flags, as they're out of date and many of them don't affect performance. Instead, shorten guide with tested and useful arguments for 2 different GCs will be presented below.
-
-***
-
 ### Choosing Java version
 
 <details>
@@ -37,32 +32,44 @@ JVM Optimization is a great way to improve performance and remove lag spikes; ~~
 
 </details>
 
-I recommend sticking with latest Java, since C2ME has native optimization active only when using newer Java (22+).
+I recommend sticking with LTS Java, since C2ME has native optimization active only when using newer Java (22+).
 
 ### Choosing Java runtime
 
 There's plenty of Java runtimes, but for Minecraft clients I recommend choosing them from this short list:
 
- - Adoptium - [Downloads](https://adoptium.net/temurin/releases/?package=jre)
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
- - GraalVM - Unlike the two above, uses a more aggressive Java compiler and has several optimizations that can also be enabled via flags. [Downloads](https://www.graalvm.org/downloads/)  
-GraalVM also has early access builds, which can be downloaded on this page - [Downloads](https://github.com/graalvm/oracle-graalvm-ea-builds/releases)
+ - GraalVM - Has more optimizations. [Downloads](https://www.graalvm.org/downloads/)
 
-If you don't know what to pick, I personally use and can recommend Azul Zulu JRE.
+If you're using Prism Launcher, you can download Azul Zulu right from a launcher in Java -> Management.
 
 ***
 
 ### Choosing GC with optimized flags
 
+**Paste Base JVM flags to your JVM arguments, if needed make tweaks to them, and then add GC args. You should choose only one GC at a time.**
+
+<details>
+    <summary>Base JVM flags:</summary>
+
+    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+AlwaysPreTouch
+
+</details>
+
 > [!NOTE]
-> In Java 24 and later, you can also add `-XX:+UseCompactObjectHeaders` to any of these JVM flags.
+> Using `-XX:+AlwaysPreTouch` increases boot time, but decreases stuttering by reserving allocated RAM. You can compensate boot time by using Java 25.
+
+> [!NOTE]
+> In Java 24 and later, you should also add `-XX:+UseCompactObjectHeaders`.
+
+***
 
 ZGC Generational it's a no pause garbage collector, which requires Java 21, more CPU power and more memory. It provides 0 lags when freeing memory.
 
 <details>
-    <summary>ZGC Generational with Minecraft performant flags (without memory allocation and Large Pages):</summary>
+    <summary>ZGC Generational:</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseZGC -XX:+ZGenerational
+    -XX:+UseZGC -XX:+ZGenerational
 
 </details>
 
@@ -77,9 +84,9 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 **Note that any Oracle Java builds don't provide Shenandoah.**
 
 <details>
-    <summary>Shenandoah with Minecraft performant flags (without memory allocation and Large Pages):</summary>
+    <summary>Shenandoah:</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
+    -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
 
 </details>
 
@@ -93,9 +100,9 @@ If Shenandoah and ZGC Generational are not suitable for your system, you could s
 Some launchers may not set any JVM arguments, which can lead to random freezes. In this case, try to manually set them.
 
 <details>
-    <summary>G1GC with Minecraft performant flags (without memory allocation and Large Pages):</summary>
+    <summary>G1GC:</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+    -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 </details>
 

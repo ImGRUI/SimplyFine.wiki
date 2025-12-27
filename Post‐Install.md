@@ -52,7 +52,7 @@ If you're using Prism Launcher, you can download Azul Zulu right from a launcher
 <details>
     <summary>Base JVM flags:</summary>
 
-    -XX:+UnlockExperimentalVMOptions -XX:+TrustFinalNonStaticFields -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -XX:+AlwaysPreTouch
+    -XX:+DisableExplicitGC -XX:+AlwaysPreTouch
 
 </details>
 

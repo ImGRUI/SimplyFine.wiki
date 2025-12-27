@@ -105,7 +105,3 @@ Some launchers may not set any JVM arguments, which can lead to random freezes. 
     -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 </details>
-
-***
-
-Using Large Pages is another way to boost performance, but tinker with it on your own risk: [Large Pages.](https://github.com/Mukul1127/Minecraft-Java-Flags/blob/main/README.md#large-pages)

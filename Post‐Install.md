@@ -18,6 +18,10 @@ This optimization is huge for memory usage, but conflicts with mods like Better 
 
 Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
 
+## Ixeris
+
+Ixeris improves FPS stability when moving camera, especially with high mouse polling rate. It also has some side effects: for example, you can freely move your Minecraft window without it freezing. [Download](https://modrinth.com/mod/ixeris)
+
 ## JVM Optimization
 
 ### Choosing Java version

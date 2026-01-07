@@ -43,7 +43,7 @@ I recommend sticking with LTS Java, since C2ME has native optimization active on
 There's plenty of Java runtimes, but for Minecraft clients I recommend choosing them from this short list:
 
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
- - GraalVM - Has more optimizations. [Downloads](https://www.graalvm.org/downloads/)
+ - GraalVM - Has more optimizations, but may bring issues impossible to debug. [Downloads](https://www.graalvm.org/downloads/)
 
 If you're using Prism Launcher, you can download Azul Zulu right from a launcher in Java -> Management.
 
@@ -68,7 +68,7 @@ If you're using Prism Launcher, you can download Azul Zulu right from a launcher
 
 ***
 
-ZGC Generational it's a no pause garbage collector, which requires Java 21, more CPU power and more memory. It provides 0 lags when freeing memory.
+ZGC Generational it's a no pause garbage collector, which requires Java 21+. It provides 0 lags when freeing memory. Default with 26.1 in Minecraft Launcher. **Best choice in most cases.**
 
 <details>
     <summary>ZGC Generational:</summary>
@@ -81,8 +81,6 @@ ZGC Generational it's a no pause garbage collector, which requires Java 21, more
 > In Java 23 `-XX:+ZGenerational` option is set by default when using ZGC, so this argument may be removed in this and future versions.
 
 ***
-
-If you're low on memory, or you're more CPU limited, you can use Shenandoah.
 
 Shenandoah it's a low pause time garbage collector, which performs well on clients. It's available from Java 11, for Java 8 you'll need to use [Red Hat OpenJDK.](https://developers.redhat.com/products/openjdk/download)  
 **Note that any Oracle Java builds don't provide Shenandoah.**
@@ -100,8 +98,6 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 ***
 
 If Shenandoah and ZGC Generational are not suitable for your system, you could stick with G1GC defaults.
-
-Some launchers may not set any JVM arguments, which can lead to random freezes. In this case, try to manually set them.
 
 <details>
     <summary>G1GC:</summary>

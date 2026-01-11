@@ -43,9 +43,9 @@ I recommend sticking with LTS Java, since C2ME has native optimization active on
 There's plenty of Java runtimes, but for Minecraft clients I recommend choosing them from this short list:
 
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
- - GraalVM - Has more optimizations, but may bring issues impossible to debug. [Downloads](https://www.graalvm.org/downloads/)
+ - Adoptium - [Downloads](https://adoptium.net/temurin/releases)
 
-If you're using Prism Launcher, you can download Azul Zulu right from a launcher in Java -> Management.
+If you're using Prism Launcher, you can download them right from a launcher in Java -> Management.
 
 ***
 
@@ -61,7 +61,7 @@ If you're using Prism Launcher, you can download Azul Zulu right from a launcher
 </details>
 
 > [!NOTE]
-> Using `-XX:+AlwaysPreTouch` increases boot time, but decreases stuttering by reserving allocated RAM. You can compensate boot time by using Java 25.
+> If you're using official launcher, you should add memory flags. `-Xms4G -Xmx4G` for 4G. I recommend allocating from 2G to 6G, 8G is more than enough.
 
 > [!NOTE]
 > In Java 24 and later, you should also add `-XX:+UseCompactObjectHeaders`.

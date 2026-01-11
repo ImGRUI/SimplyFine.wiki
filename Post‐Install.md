@@ -61,7 +61,7 @@ If you're using Prism Launcher, you can download them right from a launcher in J
 </details>
 
 > [!NOTE]
-> If you're using official launcher, you should add memory flags. `-Xms4G -Xmx4G` for 4G. I recommend allocating from 2G to 6G, 8G is more than enough.
+> Set minimum and maximum memory allocation to the same value in your launcher. If you're using official launcher, you should add memory flags (`-Xms4G -Xmx4G` for 4G). I recommend allocating from 2G to 6G, 8G is more than enough.
 
 > [!NOTE]
 > In Java 24 and later, you should also add `-XX:+UseCompactObjectHeaders`.
@@ -88,12 +88,12 @@ Shenandoah it's a low pause time garbage collector, which performs well on clien
 <details>
     <summary>Shenandoah:</summary>
 
-    -XX:+UseShenandoahGC -XX:ShenandoahGuaranteedGCInterval=1000000 -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
+    -XX:+UseShenandoahGC -XX:ShenandoahGCHeuristics=adaptive -XX:ShenandoahGCMode=iu
 
 </details>
 
 > [!NOTE]
-> You may need to remove `-XX:ShenandoahGCMode=iu` in newer Java versions.
+> You should replace `-XX:ShenandoahGCMode=iu` with `-XX:ShenandoahGCMode=generational` in Java 25+.
 
 ***
 

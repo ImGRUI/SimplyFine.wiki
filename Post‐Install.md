@@ -24,6 +24,9 @@ Ixeris improves FPS stability when moving camera, especially with high mouse pol
 
 ## JVM Optimization
 
+> [!WARNING]
+> If you're using official Minecraft launcher with 26.1 and later, you can skip JVM optimization, as it's bundled in args already. The only difference is lack of `-XX:+DisableExplicitGC`, which you can add manually.
+
 ### Choosing Java version
 
 <details>
@@ -56,7 +59,7 @@ If you're using Prism Launcher, you can download them right from a launcher in J
 <details>
     <summary>Base JVM flags:</summary>
 
-    -XX:+DisableExplicitGC -XX:+AlwaysPreTouch
+    -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -XX:+DisableExplicitGC
 
 </details>
 
@@ -102,6 +105,6 @@ If Shenandoah and ZGC Generational are not suitable for your system, you could s
 <details>
     <summary>G1GC:</summary>
 
-    -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+    -XX:+UseG1GC
 
 </details>

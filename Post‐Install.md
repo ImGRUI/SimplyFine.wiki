@@ -48,7 +48,7 @@ There's plenty of Java runtimes, but for Minecraft clients I recommend choosing 
  - Azul Zulu - [Downloads](https://www.azul.com/downloads/#downloads-table-zulu) (Choose Java Package - JRE)
  - Adoptium - [Downloads](https://adoptium.net/temurin/releases)
 
-If you're using Prism Launcher, you can download them right from a launcher in Java -> Management.
+If you're using Prism Launcher, you can download them right from a launcher in Java -> Installations.
 
 ***
 

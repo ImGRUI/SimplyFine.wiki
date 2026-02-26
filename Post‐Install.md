@@ -1,14 +1,8 @@
 # Further Optimization
 
-**This is an addition to the SO wiki, so make sure to read it first.**
-
 ## Removing unused mods
 
 If you have used OptiFine but not all of its features, you may disable/uninstall the mods you don't use for its features, to benefit from faster loading times and possibly higher performance.
-
-## Enabling More Culling BlockState Culling
-
-Due to some issues, BlockState Culling is not enabled by default. SIF ships all necessary tweaks to More Culling, so all features will be there when  enabling BlockState Culling back again. This can greatly help FPS stability in bamboo jungle or such heavy scenarios.
 
 ## Enabling ModernFix dynamic_resources
 
@@ -16,11 +10,11 @@ This optimization is huge for memory usage, but conflicts with mods like Better 
 
 ## Nvidium (Nvidia-only, 16xx+)
 
-Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here](https://github.com/drouarb/nvidium/releases).
+Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here.](https://github.com/drouarb/nvidium/releases)
 
 ## Ixeris
 
-Ixeris improves FPS stability when moving camera, especially with high mouse polling rate. It also has some side effects: for example, you can freely move your Minecraft window without it freezing. [Download](https://modrinth.com/mod/ixeris)
+Ixeris improves FPS stability when moving camera, especially with high mouse polling rate. It also has some side effects: for example, you can freely move your Minecraft window without it freezing. [Modrinth](https://modrinth.com/mod/ixeris)
 
 ## JVM Optimization
 

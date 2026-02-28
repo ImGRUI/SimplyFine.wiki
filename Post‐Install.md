@@ -1,4 +1,36 @@
-# Further Optimization
+# Tweaks
+
+## Better Block Entities scheduler override (1.21.11+)
+
+> [!CAUTION]
+> This will break BBE resourcepack compatibility that change block entity animations using EMF! Please, don't report any issues to BBE caused by this change!
+
+Starting with 1.3.0, it's possible to use EMF resourcepacks that change block entity animations (e.g. chests) with BBE. It comes with one condition - you're forced to use "Smart" scheduler, which delays updating block entity until you can't see it.  
+If you want to use "Fast" scheduler, which updates immediately and looks better, with EMF enabled, and don't use any block entity related resourcepacks, you can override blocking check.
+
+**Add this to BBEConfig.json:**
+```
+"bbe.config.storage.hidden": [{"option": "override.forced_updatescheduler","value": true}]
+```
+**Example config after changes:**
+```
+{
+  "bbe.config.storage.main": [
+    {
+      "option": "optimize.banner",
+      "value": false
+    },
+	{
+      "option": "misc.update_scheduler",
+      "value": 0
+    }
+  ],
+  "bbe.config.storage.hidden": [{"option": "override.forced_updatescheduler","value": true}]
+}
+```
+
+
+# Optimization
 
 ## Removing unused mods
 

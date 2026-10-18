@@ -10,7 +10,7 @@ This optimization is huge for memory usage, but conflicts with mods or causes cr
 
 ## Nvidium (Nvidia-only, 16xx+)
 
-Nvidium is a replacement engine for Sodium that hasn't been updated for a long time. There's updated fork that I'm not including yet due to some issues, but you can try it for yourself [here.](https://modrinth.com/mod/nvidium)
+Nvidium is a replacement engine for Sodium. You can try it for yourself [here.](https://modrinth.com/mod/nvidium)
 
 ## JVM Optimization
 

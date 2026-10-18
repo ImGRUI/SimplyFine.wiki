@@ -18,8 +18,3 @@ Report it to [Issues.](https://github.com/ImGRUI/SimplyFine/issues)
 ### Why FastNoise isn't included?
 
 [#41](https://codeberg.org/ZenXArch/FastNoise/issues/41) and [#39](https://codeberg.org/ZenXArch/FastNoise/issues/39)
-
-## OptiFine features
-
-- To enable OptiFine capes or any other, change settings of the Cape Provider mod in the Mod Menu.
-- To enable Better Grass, edit config of LambdaBetterGrass in Video Options.

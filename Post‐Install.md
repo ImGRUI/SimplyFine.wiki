@@ -16,6 +16,10 @@ Nvidium is a replacement engine for Sodium. You can try it for yourself [here.](
 
 For better particle performance, you can install [AsyncParticles](https://modrinth.com/mod/asyncparticles) and remove ParticleCore (with Fzzy Config). AsyncParticles may cause issues in some scenarios, hence why it isn't included by default.
 
+## FastNoise and other
+
+Due to some issues ([#32](https://codeberg.org/ZenXArch/FastNoise/issues/32), [#38](https://codeberg.org/ZenXArch/FastNoise/issues/38)), Fast Noise and other mods by ZenXArch aren't included by default. Mods: [ZConfig](https://modrinth.com/mod/zconfig), [Fast Noise](https://modrinth.com/mod/zfastnoise), [Fast Surface](https://modrinth.com/mod/zfastsurface), [Material Rule Compiler](https://modrinth.com/mod/zmaterial-rule-compiler).
+
 ## JVM Optimization
 
 > [!WARNING]

@@ -12,6 +12,10 @@ This optimization is huge for memory usage, but conflicts with mods or causes cr
 
 Nvidium is a replacement engine for Sodium. You can try it for yourself [here.](https://modrinth.com/mod/nvidium)
 
+## AsyncParticles
+
+For better particle performance, you can install [AsyncParticles](https://modrinth.com/mod/asyncparticles) and remove ParticleCore (with Fzzy Config). AsyncParticles may cause issues in some scenarios, hence why it isn't included by default.
+
 ## JVM Optimization
 
 > [!WARNING]

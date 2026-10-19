@@ -14,7 +14,3 @@ Yes, as long as you provide credit where it's visible. A note at the end of your
 ### I've encountered a bug, what do I do?
 
 Report it to [Issues.](https://github.com/ImGRUI/SimplyFine/issues)
-
-### Why FastNoise isn't included?
-
-[#41](https://codeberg.org/ZenXArch/FastNoise/issues/41) and [#39](https://codeberg.org/ZenXArch/FastNoise/issues/39)

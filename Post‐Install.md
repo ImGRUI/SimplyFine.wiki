@@ -1,3 +1,9 @@
+# Non-optimization
+
+## No Chat Reports
+
+If you want to disable chat reporting and be aware of it, install [No Chat Reports](https://modrinth.com/mod/no-chat-reports). Configs are already bundled in the modpack.
+
 # Optimization
 
 ## Removing unused mods

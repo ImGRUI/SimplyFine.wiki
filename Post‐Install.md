@@ -40,6 +40,7 @@ Due to some issues ([#32](https://codeberg.org/ZenXArch/FastNoise/issues/32), [#
  - 1.16: **Java 8 (for mods), vanilla Java 17+ (including client mods)**
  - 1.17 and above: **Java 17+**
  - 1.20.5 and above: **Java 21+**
+ - 26.1 and above: **Java 25+**
 
 </details>
 
